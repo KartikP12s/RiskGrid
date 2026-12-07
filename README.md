@@ -35,7 +35,7 @@ The response includes the parameters, model version, position snapshot fingerpri
 4. VaR is the empirical loss quantile. ES averages the worst tail probability mass, including the fractional weight of a boundary observation when needed. Contributions use the same portfolio loss scenarios, so they sum to total ES and can be negative when an asset class offsets tail losses.
 5. Three named stresses apply explicit shocks and report P&L by asset class. Yield and spread inputs are absolute decimal changes, while equity, FX and commodity inputs are decimal returns. The API returns USD P&L and the dashboard displays rate and spread shocks in basis points.
 
-The model uses synthetic positions and fixed normal-factor assumptions. It has linear sensitivities, constant volatility and correlation, and USD notionals. It does not model option convexity, liquidity, default jumps, or regime changes. The stress scenarios are fixed shocks and are independent of the simulation horizon.
+The model uses synthetic positions and fixed normal-factor assumptions. It has linear sensitivities, constant volatility and correlation, and USD notionals. Options and market dislocations would require additional assumptions for convexity, liquidity, default jumps, and regime changes. The stress scenarios are fixed shocks and are independent of the simulation horizon.
 
 ## Measured example
 

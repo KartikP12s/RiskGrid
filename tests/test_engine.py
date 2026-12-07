@@ -41,7 +41,8 @@ def test_portfolio_regression_parallel_attribution_and_stress(tmp_path):
     assert sum(row["expected_shortfall_usd"] for row in parallel["asset_classes"]) == pytest.approx(
         parallel["risk"]["expected_shortfall_usd"]
     )
-    assert parallel["risk"]["expected_shortfall_usd"] >= parallel["risk"]["var_usd"] > 0
+    assert parallel["risk"]["var_usd"] == pytest.approx(594_221.93, abs=0.02)
+    assert parallel["risk"]["expected_shortfall_usd"] == pytest.approx(696_546.01, abs=0.02)
 
     # Independent scalar revaluation of every position for one named shock.
     stress = parallel["stress_tests"][0]
