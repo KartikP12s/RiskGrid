@@ -1,0 +1,42 @@
+[
+  {
+    "scenarios": 10000,
+    "workers": 1,
+    "runs": 25,
+    "median_valuation_ms": 0.204,
+    "median_api_ms": 3.014,
+    "p95_api_ms": 4.31,
+    "var_usd": 594221.93,
+    "expected_shortfall_usd": 696546.01
+  },
+  {
+    "scenarios": 10000,
+    "workers": 4,
+    "runs": 25,
+    "median_valuation_ms": 0.364,
+    "median_api_ms": 3.18,
+    "p95_api_ms": 3.688,
+    "var_usd": 594221.93,
+    "expected_shortfall_usd": 696546.01
+  },
+  {
+    "scenarios": 100000,
+    "workers": 1,
+    "runs": 25,
+    "median_valuation_ms": 2.484,
+    "median_api_ms": 22.609,
+    "p95_api_ms": 24.894,
+    "var_usd": 602761.33,
+    "expected_shortfall_usd": 698125.64
+  },
+  {
+    "scenarios": 100000,
+    "workers": 4,
+    "runs": 25,
+    "median_valuation_ms": 2.237,
+    "median_api_ms": 22.221,
+    "p95_api_ms": 23.544,
+    "var_usd": 602761.33,
+    "expected_shortfall_usd": 698125.64
+  }
+]
